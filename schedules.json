@@ -1,0 +1,4501 @@
+{
+  "2025-10-07|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-02|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [
+          "Hana Shanefelter",
+          "Adam Shanefelter",
+          "Aariv Patel",
+          "Neeva  Patel"
+        ],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [
+          "Anderson Dozier",
+          "John Patrick Glister",
+          "ETHAN HOLLOWAY",
+          "SOPHIA HOLLOWAY"
+        ],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [
+          "Lenora Anewalt-Newberry",
+          "Logan Dirienzo",
+          "Lilly Dirienzo",
+          "Everly Froehlich"
+        ],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [
+          "Brody Behrle",
+          "Lucas Ngaleu",
+          "Lemuel Ngaleu",
+          "Lael Ngaleu *",
+          "Lianna Titus ",
+          "Bianca Titus *"
+        ],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {
+          "Hana Shanefelter": "",
+          "Adam Shanefelter": "",
+          "Aariv Patel": "reached",
+          "Neeva  Patel": "reached"
+        },
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {
+          "Anderson Dozier": "",
+          "John Patrick Glister": "reached",
+          "ETHAN HOLLOWAY": "",
+          "SOPHIA HOLLOWAY": ""
+        },
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {
+          "Lenora Anewalt-Newberry": "",
+          "Logan Dirienzo": "paid",
+          "Lilly Dirienzo": "paid",
+          "Everly Froehlich": "reached"
+        },
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {
+          "Brody Behrle": "",
+          "Lucas Ngaleu": "reached",
+          "Lemuel Ngaleu": "reached",
+          "Lael Ngaleu *": "reached",
+          "Lianna Titus ": "",
+          "Bianca Titus *": ""
+        },
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-01|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-10-08|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-03|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "12:00 PM",
+      "12:30 PM",
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "12:00 PM": {
+        "Michael": [
+          "Mateo Grady",
+          "Ethan Shook"
+        ],
+        "Jed": []
+      },
+      "12:30 PM": {
+        "Michael": [
+          "William Gentile *"
+        ],
+        "Jed": []
+      },
+      "1:00 PM": {
+        "Michael": [
+          "Noah Kang",
+          "Arthur Rayburn"
+        ],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [
+          "Lukas Amlakie"
+        ],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [
+          "Evelyn Hathaway  [C]"
+        ],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [
+          "Hadley Reese",
+          "Lange Hogan *"
+        ],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [
+          "Nora Baker",
+          "Natalie Baker *"
+        ],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [
+          "Bodhi Wilkinson",
+          "Archer  Wilkinson",
+          "Presley Taylor",
+          "Harper Bates",
+          "Cairo Nwagbo",
+          "Josiah Nwagbo",
+          "Katherine Gale",
+          "Danny Gale III"
+        ],
+        "Jed": [
+          "Cooper Matson *"
+        ]
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "12:00 PM": {
+        "Michael": {
+          "Mateo Grady": "paid",
+          "Ethan Shook": "paid"
+        },
+        "Jed": {}
+      },
+      "12:30 PM": {
+        "Michael": {
+          "William Gentile *": "reached"
+        },
+        "Jed": {}
+      },
+      "1:00 PM": {
+        "Michael": {
+          "Noah Kang": "paid",
+          "Arthur Rayburn": "paid"
+        },
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {
+          "Lukas Amlakie": "reached"
+        },
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {
+          "Evelyn Hathaway  [C]": "paid"
+        },
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {
+          "Hadley Reese": "paid",
+          "Lange Hogan *": "reached"
+        },
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {
+          "Nora Baker": "reached",
+          "Natalie Baker *": "reached"
+        },
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {
+          "Bodhi Wilkinson": "reached",
+          "Archer  Wilkinson": "reached",
+          "Presley Taylor": "paid",
+          "Harper Bates": "paid",
+          "Cairo Nwagbo": "paid",
+          "Josiah Nwagbo": "paid",
+          "Katherine Gale": "paid",
+          "Danny Gale III": "paid"
+        },
+        "Jed": {
+          "Cooper Matson *": ""
+        }
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-04|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-04|Laurel": {
+    "instructors": [
+      "Michael",
+      "Jed",
+      "Catarina"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Simon Hadgu",
+          "Dinah Hadgu",
+          "Kavir Sheth",
+          "Kaz Brown",
+          "Jace Brown",
+          "Eden Lawrence",
+          "Mia Lawrence",
+          "Jet Telle",
+          "Evangeline Telle"
+        ],
+        "Jed": [],
+        "Catarina": []
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Bennett Lipin",
+          "Joseph Englander",
+          "Summer  Rios",
+          "Niam Krishnaswamy",
+          "Arvin Krishnaswamy",
+          "Jadon Tyson",
+          "Luca Tyson"
+        ],
+        "Jed": [],
+        "Catarina": []
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Anik\u00f3 Nagy",
+          "Tytus  Reid",
+          "Boaz Nagy",
+          "Elysa  Tchakoudie ",
+          "Eden  Tchakoudie ",
+          "Alice Chung",
+          "Alden Amankwah ",
+          "Elias Amankwah ",
+          "Roman Adu-Darko"
+        ],
+        "Jed": [],
+        "Catarina": []
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Ryan Choi",
+          "Claire Choi",
+          "Isaac  Carter",
+          "Mariama  Fofana",
+          "Ruqayya  Fofana",
+          "Olivia Lee",
+          "Isaiah Carter"
+        ],
+        "Jed": [],
+        "Catarina": []
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Lukas Amlakie",
+          "Delsa Chamani ",
+          "Nava sharifi",
+          "Joshua Kennedy",
+          "Ajooni Sidhu",
+          "Ajeet Sidhu",
+          "Amalia Oyenusi "
+        ],
+        "Jed": [],
+        "Catarina": []
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Parker Connerley",
+          "Reilly Connerley",
+          "Zoe  Taliaferro ",
+          "Essray  Taliaferro ",
+          "Rory Freinberg *",
+          "Lana Freinberg *"
+        ],
+        "Jed": [],
+        "Catarina": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Simon Hadgu": "paid",
+          "Dinah Hadgu": "paid",
+          "Kavir Sheth": "paid",
+          "Kaz Brown": "paid",
+          "Jace Brown": "paid",
+          "Eden Lawrence": "paid",
+          "Mia Lawrence": "paid",
+          "Jet Telle": "paid",
+          "Evangeline Telle": "paid"
+        },
+        "Jed": {},
+        "Catarina": {}
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Bennett Lipin": "paid",
+          "Joseph Englander": "paid",
+          "Summer  Rios": "paid",
+          "Niam Krishnaswamy": "paid",
+          "Arvin Krishnaswamy": "paid",
+          "Jadon Tyson": "paid",
+          "Luca Tyson": "paid"
+        },
+        "Jed": {},
+        "Catarina": {}
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Anik\u00f3 Nagy": "paid",
+          "Tytus  Reid": "paid",
+          "Boaz Nagy": "paid",
+          "Elysa  Tchakoudie ": "paid",
+          "Eden  Tchakoudie ": "paid",
+          "Alice Chung": "paid",
+          "Alden Amankwah ": "paid",
+          "Elias Amankwah ": "paid",
+          "Roman Adu-Darko": "reached"
+        },
+        "Jed": {},
+        "Catarina": {}
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Ryan Choi": "paid",
+          "Claire Choi": "paid",
+          "Isaac  Carter": "paid_manual",
+          "Mariama  Fofana": "paid_manual",
+          "Ruqayya  Fofana": "paid_manual",
+          "Olivia Lee": "reached",
+          "Isaiah Carter": "paid_manual"
+        },
+        "Jed": {},
+        "Catarina": {}
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Lukas Amlakie": "paid",
+          "Delsa Chamani ": "paid",
+          "Nava sharifi": "paid",
+          "Joshua Kennedy": "paid",
+          "Ajooni Sidhu": "paid",
+          "Ajeet Sidhu": "paid",
+          "Amalia Oyenusi ": "paid_manual"
+        },
+        "Jed": {},
+        "Catarina": {}
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Parker Connerley": "paid",
+          "Reilly Connerley": "paid",
+          "Zoe  Taliaferro ": "paid",
+          "Essray  Taliaferro ": "paid",
+          "Rory Freinberg *": "paid",
+          "Lana Freinberg *": "paid"
+        },
+        "Jed": {},
+        "Catarina": {}
+      }
+    }
+  },
+  "2025-10-03|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-10-02|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-18|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "1:00 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-09-17|Laurel": {
+    "instructors": [],
+    "times": [
+      "1:00 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {}
+    }
+  },
+  "2025-09-18|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {}
+    }
+  },
+  "2025-10-07|Laurel": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-10-04|Bowie": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-10-07|Bowie": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-10-08|Laurel": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-10-09|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-13|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-13|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-10-14|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-14|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-04|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-04|SPRFC": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-06|Laurel": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Anik\u00f3 Nagy",
+          "Boaz Nagy",
+          "Luka Khanna",
+          "Mylo Khanna",
+          "Adeline Cheng",
+          "Wesley Cheng",
+          "Solomon, Surdin",
+          "Paige Samet",
+          "Lillian Samet",
+          "Dinah Hadgu",
+          "Simon Hadgu",
+          "Conor Corso",
+          "James Corso"
+        ],
+        "Jed": []
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Arvin Krishnaswamy",
+          "Aminata SARR",
+          "Josiah Rogers",
+          "Madison Fried",
+          "Mia Fried"
+        ],
+        "Jed": [
+          "Niam Krishnaswamy",
+          "Summer  Rios"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Aspen Mahone",
+          "Tytus  Reid",
+          "Evelyn Sturman",
+          "Elias Amankwah   [C]",
+          "Jonah Sturman *",
+          "Riley Edlow",
+          "Nora Edlow",
+          "Leo Askew",
+          "Aiden Ford",
+          "Annisaa Ababiya",
+          "Hamdaa Ababiya *",
+          "Alden Amankwah   [C]"
+        ],
+        "Jed": []
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Claire Choi",
+          "Ryan Choi",
+          "Taylor Settles *",
+          "Matthew Xu",
+          "Mariama  Fofana",
+          "Ruqayya  Fofana",
+          "Jadon Tyson",
+          "Ellie Li",
+          "Luca Tyson",
+          "Johan Vazquez Harriott",
+          "Ajooni Sidhu",
+          "Ajeet Sidhu"
+        ],
+        "Jed": []
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Bryant Boateng *",
+          "London Boateng *",
+          "Hailey Eberhardt",
+          "Colby Wheeler ",
+          "Kingston Tam",
+          "Timi Idris",
+          "Robert Becton",
+          "Roman Becton",
+          "Olivia Lee",
+          "Parker Connerley",
+          "Reilly Connerley"
+        ],
+        "Jed": []
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Brooks  Van Tuyl",
+          "Lennon Van Tuyl",
+          "Lukas Amlakie",
+          "Briana Yarber",
+          "Savannah Freeland",
+          "AMEERAH Williams",
+          "Aziza Williams *",
+          "Martin  Sedegah Jr. ",
+          "Noah Clark"
+        ],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Anik\u00f3 Nagy": "paid",
+          "Boaz Nagy": "paid",
+          "Luka Khanna": "paid",
+          "Mylo Khanna": "paid",
+          "Adeline Cheng": "paid",
+          "Wesley Cheng": "paid",
+          "Solomon, Surdin": "paid",
+          "Paige Samet": "paid",
+          "Lillian Samet": "paid",
+          "Dinah Hadgu": "paid",
+          "Simon Hadgu": "paid",
+          "Conor Corso": "paid_manual",
+          "James Corso": "paid_manual"
+        },
+        "Jed": {}
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Arvin Krishnaswamy": "paid",
+          "Aminata SARR": "paid",
+          "Josiah Rogers": "paid",
+          "Madison Fried": "reached",
+          "Mia Fried": "reached"
+        },
+        "Jed": {
+          "Niam Krishnaswamy": "paid",
+          "Summer  Rios": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Aspen Mahone": "paid",
+          "Tytus  Reid": "paid",
+          "Evelyn Sturman": "paid",
+          "Elias Amankwah   [C]": "reached",
+          "Jonah Sturman *": "paid",
+          "Riley Edlow": "",
+          "Nora Edlow": "",
+          "Leo Askew": "",
+          "Aiden Ford": "paid",
+          "Annisaa Ababiya": "",
+          "Hamdaa Ababiya *": "",
+          "Alden Amankwah   [C]": "reached"
+        },
+        "Jed": {}
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Claire Choi": "paid",
+          "Ryan Choi": "paid",
+          "Taylor Settles *": "paid_manual",
+          "Matthew Xu": "paid",
+          "Mariama  Fofana": "paid",
+          "Ruqayya  Fofana": "paid",
+          "Jadon Tyson": "paid",
+          "Ellie Li": "paid_manual",
+          "Luca Tyson": "paid",
+          "Johan Vazquez Harriott": "paid_manual",
+          "Ajooni Sidhu": "paid_manual",
+          "Ajeet Sidhu": "paid_manual"
+        },
+        "Jed": {}
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Bryant Boateng *": "",
+          "London Boateng *": "",
+          "Hailey Eberhardt": "paid",
+          "Colby Wheeler ": "paid",
+          "Kingston Tam": "paid",
+          "Timi Idris": "paid",
+          "Robert Becton": "paid_manual",
+          "Roman Becton": "paid_manual",
+          "Olivia Lee": "paid_manual",
+          "Parker Connerley": "paid",
+          "Reilly Connerley": "paid"
+        },
+        "Jed": {}
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Brooks  Van Tuyl": "paid",
+          "Lennon Van Tuyl": "paid",
+          "Lukas Amlakie": "paid",
+          "Briana Yarber": "paid",
+          "Savannah Freeland": "paid",
+          "AMEERAH Williams": "paid_manual",
+          "Aziza Williams *": "paid_manual",
+          "Martin  Sedegah Jr. ": "paid",
+          "Noah Clark": "paid"
+        },
+        "Jed": {}
+      }
+    }
+  },
+  "2025-03-06|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-10-15|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-09-06|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-12|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-11|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-07|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-08|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-09|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-10|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-13|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-05|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-10-15|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-07|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Rowan Kambhampati",
+          "Ariya Kambhampati",
+          "Greyson Poertner ",
+          "Ryan Ware",
+          "Kavir Sheth",
+          "Madeline Sacks",
+          "Gerald  Joyce IV",
+          "Elliot Lee",
+          "Manessah Hamilton *"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Lily Fitzpatrick",
+          "Lennon Fitzpatrick",
+          "Evie French",
+          "Kane Schear",
+          "Luna Schear",
+          "Liam Dickerson ",
+          "Cameron  Davis"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Ollie Geltman",
+          "Tess Geltman *",
+          "Jace Hamburg",
+          " Hamburg",
+          "Kate Rhee *",
+          "Emma Rhee *",
+          "Luke Williams",
+          "Henry Williams *",
+          "Avrum KAysin",
+          "Maya Kaysin *"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Jayna Singh",
+          "Joseph Englander",
+          "Kate Rhee *",
+          "Emma Rhee *",
+          "Leo Janloo",
+          "Liam Janloo",
+          "Amalia Oyenusi ",
+          "Rylan Scott",
+          "Kayleb Farmer"
+        ]
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Jamison Jones",
+          "Jordyn  Jones",
+          "Ray Jones *",
+          "Alice Chung",
+          "Kavith Wanigasundara",
+          "Senuli Wanigasundara",
+          "Nava sharifi",
+          "Sherry George",
+          "Luke George"
+        ]
+      },
+      "11:30 AM": {
+        "Michael": [
+          "London Boateng *",
+          "Haana Rahman",
+          "Bryant Boateng *",
+          "Kinza Rahman",
+          "Delsa Chamani",
+          "Matthew Taubman",
+          "Windell Wedderburn",
+          "Diann Wedderburn*"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Rowan Kambhampati": "paid",
+          "Ariya Kambhampati": "paid",
+          "Greyson Poertner ": "paid",
+          "Ryan Ware": "paid",
+          "Kavir Sheth": "paid",
+          "Madeline Sacks": "paid_manual",
+          "Gerald  Joyce IV": "paid",
+          "Elliot Lee": "paid",
+          "Manessah Hamilton *": "paid_manual"
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Lily Fitzpatrick": "paid",
+          "Lennon Fitzpatrick": "paid",
+          "Evie French": "paid",
+          "Kane Schear": "",
+          "Luna Schear": "",
+          "Liam Dickerson ": "",
+          "Cameron  Davis": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Ollie Geltman": "paid",
+          "Tess Geltman *": "paid_manual",
+          "Jace Hamburg": "paid",
+          " Hamburg": "paid",
+          "Kate Rhee *": "paid_manual",
+          "Emma Rhee *": "",
+          "Luke Williams": "paid",
+          "Henry Williams *": "paid_manual",
+          "Avrum KAysin": "paid",
+          "Maya Kaysin *": "paid_manual"
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Jayna Singh": "paid",
+          "Joseph Englander": "paid",
+          "Kate Rhee *": "",
+          "Emma Rhee *": "",
+          "Leo Janloo": "paid",
+          "Liam Janloo": "paid",
+          "Amalia Oyenusi ": "",
+          "Rylan Scott": "paid",
+          "Kayleb Farmer": ""
+        }
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Jamison Jones": "",
+          "Jordyn  Jones": "",
+          "Ray Jones *": "paid",
+          "Alice Chung": "paid",
+          "Kavith Wanigasundara": "paid",
+          "Senuli Wanigasundara": "paid",
+          "Nava sharifi": "",
+          "Sherry George": "paid",
+          "Luke George": "paid"
+        }
+      },
+      "11:30 AM": {
+        "Michael": {
+          "London Boateng *": "paid_manual",
+          "Haana Rahman": "",
+          "Bryant Boateng *": "paid_manual",
+          "Kinza Rahman": "",
+          "Delsa Chamani": "paid",
+          "Matthew Taubman": "paid",
+          "Windell Wedderburn": "paid",
+          "Diann Wedderburn*": ""
+        }
+      }
+    }
+  },
+  "2025-09-13|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Tytus  Reid",
+          "Cameron  Zhu",
+          "Luka Khanna",
+          "Mylo Khanna",
+          "Logan Johnson",
+          "Jamison Jones",
+          "Jordyn  Jones",
+          "Ray Jones",
+          "Demi Freinberg"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Amalia Oyenusi",
+          "Jai Knight",
+          "Anik\u00f3 Nagy",
+          "Boaz Nagy",
+          "Niam Krishnaswamy",
+          "Arvin Krishnaswamy",
+          "Summer  Rios",
+          "Ellie Li"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Escher  Navarro",
+          "Shaw Navarro",
+          "Paige Samet",
+          "Lillian Samet",
+          "Nava sharifi",
+          "Leo Askew",
+          "Alexander Snyder",
+          "Isaac Snyder"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Ajooni Sidhu",
+          "Ajeet Sidhu",
+          "Matthew Xu",
+          "Claire Choi",
+          "Ryan Choi",
+          "Mariama  Fofana",
+          "Ruqayya  Fofana"
+        ]
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Lukas Amlakie",
+          "Robert Becton",
+          "Roman Becton",
+          "Annisaa Ababiya",
+          "Hamdaa Ababiya",
+          "Cam Freinberg",
+          "Timi Idris"
+        ]
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Parker Connerley",
+          "Reilly Connerley",
+          "Elliott Reed",
+          "Noah Clark",
+          "Jonah Sturman",
+          "Ollie Geltman",
+          "Tess Geltman",
+          "Essray  Taliaferro",
+          "Zoe  Taliaferro"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Tytus  Reid": "paid",
+          "Cameron  Zhu": "paid",
+          "Luka Khanna": "paid",
+          "Mylo Khanna": "paid",
+          "Logan Johnson": "",
+          "Jamison Jones": "",
+          "Jordyn  Jones": "",
+          "Ray Jones": "paid",
+          "Demi Freinberg": ""
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Amalia Oyenusi": "",
+          "Jai Knight": "paid",
+          "Anik\u00f3 Nagy": "paid",
+          "Boaz Nagy": "paid",
+          "Niam Krishnaswamy": "paid",
+          "Arvin Krishnaswamy": "paid",
+          "Summer  Rios": "paid",
+          "Ellie Li": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Escher  Navarro": "paid",
+          "Shaw Navarro": "paid",
+          "Paige Samet": "paid",
+          "Lillian Samet": "paid",
+          "Nava sharifi": "paid",
+          "Leo Askew": "",
+          "Alexander Snyder": "paid",
+          "Isaac Snyder": "paid"
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Ajooni Sidhu": "paid",
+          "Ajeet Sidhu": "paid",
+          "Matthew Xu": "paid",
+          "Claire Choi": "paid",
+          "Ryan Choi": "paid",
+          "Mariama  Fofana": "",
+          "Ruqayya  Fofana": ""
+        }
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Lukas Amlakie": "paid",
+          "Robert Becton": "",
+          "Roman Becton": "",
+          "Annisaa Ababiya": "",
+          "Hamdaa Ababiya": "",
+          "Cam Freinberg": "paid",
+          "Timi Idris": "paid"
+        }
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Parker Connerley": "paid",
+          "Reilly Connerley": "paid",
+          "Elliott Reed": "",
+          "Noah Clark": "paid",
+          "Jonah Sturman": "paid",
+          "Ollie Geltman": "paid",
+          "Tess Geltman": "",
+          "Essray  Taliaferro": "paid",
+          "Zoe  Taliaferro": "paid"
+        }
+      }
+    }
+  },
+  "2025-09-13|Bowie": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-14|Laurel": {
+    "instructors": [
+      "Micheal"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Micheal": [
+          "Wesley Chen",
+          "Evie French",
+          "Melodi Oluwole",
+          "Malachi Oluwole",
+          "Kavir Sheth",
+          "Zander  Sim",
+          "Madeline Sacks",
+          "Aliza Nizami",
+          "Idris Nizami"
+        ]
+      },
+      "9:30 AM": {
+        "Micheal": [
+          "Enzo Chen",
+          " Hamburg",
+          "Jace Hamburg",
+          "Alice Chung",
+          "Adeline Cheng",
+          "Wesley Cheng",
+          "Elliot Lee",
+          "Gerald  Joyce IV",
+          "Liam Dickerson "
+        ]
+      },
+      "10:00 AM": {
+        "Micheal": [
+          "Avrum KAysin",
+          "Maya Kaysin",
+          "Sadie Murphy",
+          "Bennett Lipin",
+          "Hana Shanefelter",
+          "Adam Shanefelter",
+          "Kate Rhee",
+          "Emma Rhee",
+          "Martin  Sedegah Jr.",
+          "Henry Chung*"
+        ]
+      },
+      "10:30 AM": {
+        "Micheal": [
+          "Eva  Seye",
+          "Poppy Jenkins",
+          "Cole Jenkins",
+          "Remington Worsely *",
+          "Kate Rhee",
+          "Emma Rhee",
+          "Johan Vazquez Harriott",
+          "Liam Janloo",
+          "Kilian Scrivener",
+          "Alice Chung",
+          "Henry Chung*"
+        ]
+      },
+      "11:00 AM": {
+        "Micheal": [
+          "Mia  Williams",
+          "Isabella  Williams",
+          "Kavith Wanigasundara",
+          "Senuli Wanigasundara",
+          "Hailey Eberhardt",
+          "Haana Rahman",
+          "Kinza Rahman",
+          "Anara Patel",
+          "Sahana Patel",
+          "Delsa Chamani "
+        ]
+      },
+      "11:30 AM": {
+        "Micheal": [
+          "Matthew Taubman",
+          "Tsemaye Omatsola",
+          "Windell Wedderburn",
+          "Jordyn Hirschheimer",
+          "Reid Hirschjeimer",
+          "Ellie Massey*",
+          "Henry Massey*",
+          "Bryant Boateng",
+          "London Boateng"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Micheal": {
+          "Wesley Chen": "paid",
+          "Evie French": "paid",
+          "Melodi Oluwole": "paid",
+          "Malachi Oluwole": "paid",
+          "Kavir Sheth": "paid",
+          "Zander  Sim": "paid",
+          "Madeline Sacks": "paid",
+          "Aliza Nizami": "",
+          "Idris Nizami": ""
+        }
+      },
+      "9:30 AM": {
+        "Micheal": {
+          "Enzo Chen": "paid",
+          " Hamburg": "paid",
+          "Jace Hamburg": "paid",
+          "Alice Chung": "paid",
+          "Adeline Cheng": "paid",
+          "Wesley Cheng": "paid",
+          "Elliot Lee": "paid",
+          "Gerald  Joyce IV": "",
+          "Liam Dickerson ": ""
+        }
+      },
+      "10:00 AM": {
+        "Micheal": {
+          "Avrum KAysin": "paid",
+          "Maya Kaysin": "",
+          "Sadie Murphy": "paid",
+          "Bennett Lipin": "paid",
+          "Hana Shanefelter": "paid",
+          "Adam Shanefelter": "paid",
+          "Kate Rhee": "",
+          "Emma Rhee": "",
+          "Martin  Sedegah Jr.": "paid",
+          "Henry Chung*": ""
+        }
+      },
+      "10:30 AM": {
+        "Micheal": {
+          "Eva  Seye": "paid",
+          "Poppy Jenkins": "paid",
+          "Cole Jenkins": "paid",
+          "Remington Worsely *": "",
+          "Kate Rhee": "",
+          "Emma Rhee": "",
+          "Johan Vazquez Harriott": "paid",
+          "Liam Janloo": "",
+          "Kilian Scrivener": "",
+          "Alice Chung": "paid",
+          "Henry Chung*": ""
+        }
+      },
+      "11:00 AM": {
+        "Micheal": {
+          "Mia  Williams": "",
+          "Isabella  Williams": "",
+          "Kavith Wanigasundara": "paid",
+          "Senuli Wanigasundara": "paid",
+          "Hailey Eberhardt": "paid",
+          "Haana Rahman": "",
+          "Kinza Rahman": "",
+          "Anara Patel": "paid",
+          "Sahana Patel": "paid",
+          "Delsa Chamani ": "paid"
+        }
+      },
+      "11:30 AM": {
+        "Micheal": {
+          "Matthew Taubman": "paid",
+          "Tsemaye Omatsola": "paid",
+          "Windell Wedderburn": "paid",
+          "Jordyn Hirschheimer": "paid",
+          "Reid Hirschjeimer": "paid",
+          "Ellie Massey*": "",
+          "Henry Massey*": "",
+          "Bryant Boateng": "",
+          "London Boateng": ""
+        }
+      }
+    }
+  },
+  "2025-09-20|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Tytus  Reid",
+          "Robert Becton",
+          "Roman Becton",
+          "Luka Khanna",
+          "Mylo Khanna",
+          "Solomon Surdin",
+          "Evie French",
+          "Wesley Chen"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Anik\u00f3 Nagy",
+          "Boaz Nagy",
+          "Matthew Taubman",
+          "Joseph Englander",
+          "Aminata SARR",
+          "IDRIS SARR",
+          "Ellie Li",
+          "Arvin Krishnaswamy",
+          "Niam Krishnaswamy"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Kaz Brown",
+          "Jace Brown",
+          "Shaw Navarro",
+          "Escher  Navarro",
+          "Elias Amankwah ",
+          "Alden Amankwah ",
+          "Aspen Mahone",
+          "Isaac Snyder",
+          "Alexander Snyder",
+          "Jonah Sturman"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Claire Choi",
+          "Ryan Choi",
+          "Olivia Lee",
+          "Taylor Settles *",
+          "Ajeet Sidhu",
+          "Ajooni Sidhu",
+          "Dinah Hadgu",
+          "Simon Hadgu"
+        ]
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Johan Vazquez Harriott",
+          "Hailey Eberhardt",
+          "Timi Idris",
+          "Jacob Crosen",
+          "Avery Crosen",
+          "Lukas Amlakie",
+          "Mariama  Fofana",
+          "Ruqayya  Fofana"
+        ]
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Noah Clark",
+          "Essray  Taliaferro ",
+          "Zoe  Taliaferro ",
+          "Cam Freinberg",
+          "Demi Freinberg",
+          "Abigail Mekdim *",
+          "Josiah Rogers"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Tytus  Reid": "",
+          "Robert Becton": "",
+          "Roman Becton": "",
+          "Luka Khanna": "paid",
+          "Mylo Khanna": "paid",
+          "Solomon Surdin": "paid",
+          "Evie French": "paid",
+          "Wesley Chen": "paid"
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Anik\u00f3 Nagy": "paid",
+          "Boaz Nagy": "paid",
+          "Matthew Taubman": "paid",
+          "Joseph Englander": "paid",
+          "Aminata SARR": "paid",
+          "IDRIS SARR": "paid",
+          "Ellie Li": "paid",
+          "Arvin Krishnaswamy": "paid",
+          "Niam Krishnaswamy": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Kaz Brown": "paid",
+          "Jace Brown": "paid",
+          "Shaw Navarro": "paid",
+          "Escher  Navarro": "paid",
+          "Elias Amankwah ": "paid",
+          "Alden Amankwah ": "paid",
+          "Aspen Mahone": "paid",
+          "Isaac Snyder": "paid",
+          "Alexander Snyder": "paid",
+          "Jonah Sturman": "paid"
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Claire Choi": "paid",
+          "Ryan Choi": "paid",
+          "Olivia Lee": "",
+          "Taylor Settles *": "",
+          "Ajeet Sidhu": "paid",
+          "Ajooni Sidhu": "paid",
+          "Dinah Hadgu": "paid",
+          "Simon Hadgu": "paid"
+        }
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Johan Vazquez Harriott": "paid",
+          "Hailey Eberhardt": "paid",
+          "Timi Idris": "paid",
+          "Jacob Crosen": "paid",
+          "Avery Crosen": "paid",
+          "Lukas Amlakie": "paid",
+          "Mariama  Fofana": "",
+          "Ruqayya  Fofana": ""
+        }
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Noah Clark": "paid",
+          "Essray  Taliaferro ": "paid",
+          "Zoe  Taliaferro ": "paid",
+          "Cam Freinberg": "paid",
+          "Demi Freinberg": "paid",
+          "Abigail Mekdim *": "",
+          "Josiah Rogers": "paid"
+        }
+      }
+    }
+  },
+  "2025-09-21|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Kavir Sheth",
+          "Conor Corso",
+          "James Corso",
+          "Madeline Sacks",
+          "Sariyah Bell *",
+          "Poppy Jenkins",
+          "Cole Jenkins",
+          "Aliza Nizami",
+          "Idris Nizami",
+          "Rose Lee"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Alice Yan",
+          "Ada Edens",
+          "Edie Edens",
+          "Liam Dickerson",
+          "Cameron  Zhu",
+          "Haana Rahman",
+          "Kinza Rahman",
+          "Enzo Chen",
+          "Martin  Sedegah Jr."
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Henry Chung*",
+          "AMEERAH Williams",
+          "Aziza Williams",
+          "Brooks  Van Tuyl",
+          "Lennon Van Tuyl",
+          "Sadie Murphy",
+          "Bennett Lipin",
+          "Jacob Holbrook",
+          "Avrum KAysin",
+          "Maya Kaysin"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Nia Eerete *",
+          "Alice Chung",
+          "Eden War",
+          "Matthew Xu",
+          "Eva  Seye",
+          "Gerald  Joyce IV",
+          "Elliot Lee"
+        ]
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Nava sharifi",
+          "Nami Sharifi*",
+          "Kavith Wanigasundara",
+          "Senuli Wanigasundara",
+          "Delsa Chamani",
+          "Bryant Boateng",
+          "London Boateng",
+          "Windell Wedderburn",
+          "Eva  Seye"
+        ]
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Bryant Boateng",
+          "London Boateng",
+          "Riley Edlow",
+          "Nora Edlow",
+          "Kiss Bailey",
+          "Ellie Massey*",
+          "Henry Massey*",
+          "Elliott Reed",
+          "Ollie Geltman",
+          "Tess Geltman"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Kavir Sheth": "paid",
+          "Conor Corso": "",
+          "James Corso": "",
+          "Madeline Sacks": "paid",
+          "Sariyah Bell *": "paid",
+          "Poppy Jenkins": "paid",
+          "Cole Jenkins": "paid",
+          "Aliza Nizami": "",
+          "Idris Nizami": "",
+          "Rose Lee": "paid"
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Alice Yan": "paid",
+          "Ada Edens": "paid",
+          "Edie Edens": "paid",
+          "Liam Dickerson": "",
+          "Cameron  Zhu": "paid",
+          "Haana Rahman": "",
+          "Kinza Rahman": "",
+          "Enzo Chen": "paid",
+          "Martin  Sedegah Jr.": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Henry Chung*": "",
+          "AMEERAH Williams": "",
+          "Aziza Williams": "",
+          "Brooks  Van Tuyl": "paid",
+          "Lennon Van Tuyl": "paid",
+          "Sadie Murphy": "paid",
+          "Bennett Lipin": "paid",
+          "Jacob Holbrook": "",
+          "Avrum KAysin": "paid",
+          "Maya Kaysin": ""
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Nia Eerete *": "",
+          "Alice Chung": "paid",
+          "Eden War": "paid",
+          "Matthew Xu": "paid",
+          "Eva  Seye": "",
+          "Gerald  Joyce IV": "",
+          "Elliot Lee": "paid"
+        }
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Nava sharifi": "paid",
+          "Nami Sharifi*": "",
+          "Kavith Wanigasundara": "paid",
+          "Senuli Wanigasundara": "paid",
+          "Delsa Chamani": "paid",
+          "Bryant Boateng": "",
+          "London Boateng": "",
+          "Windell Wedderburn": "",
+          "Eva  Seye": ""
+        }
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Bryant Boateng": "",
+          "London Boateng": "",
+          "Riley Edlow": "",
+          "Nora Edlow": "",
+          "Kiss Bailey": "",
+          "Ellie Massey*": "",
+          "Henry Massey*": "",
+          "Elliott Reed": "",
+          "Ollie Geltman": "",
+          "Tess Geltman": ""
+        }
+      }
+    }
+  },
+  "2025-09-27|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Wesley Chen",
+          "Logan Johnson",
+          "Alice Chung",
+          "Luka Khanna",
+          "Mylo Khanna",
+          "Elliot Lee"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Evie French",
+          "Ada Edens",
+          "Edie Edens",
+          "Ellie Li",
+          "Niam Krishnaswamy",
+          "Arvin Krishnaswamy",
+          "Josiah Rogers",
+          "Melodi Oluwole"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Escher  Navarro",
+          "Shaw Navarro",
+          "Alden Amankwah",
+          "Elias Amankwah",
+          "Alexander Snyder",
+          "Isaac Snyder",
+          "Jadon Tyson",
+          "Luca Tyson",
+          "Abigail Mekdim"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Taylor Settles",
+          "Ryan Choi",
+          "Claire Choi",
+          "Mariama  Fofana",
+          "Ruqayya  Fofana",
+          "Cam Freinberg",
+          "Demi Freinberg",
+          "Olivia Lee"
+        ]
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Timi Idris",
+          "Ajooni Sidhu",
+          "Ajeet Sidhu",
+          "Hailey Eberhardt",
+          "Lukas Amlakie",
+          "Andrew Kennedy",
+          "Joshua Kennedy",
+          "Madeline Sacks",
+          "Johan Vazquez Harriott"
+        ]
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Parker Connerley",
+          "Reilly Connerley",
+          "Tsemaye Omatsola",
+          "Daxton Zarr-Johnston",
+          "Robert Becton",
+          "Roman Becton"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Wesley Chen": "paid",
+          "Logan Johnson": "",
+          "Alice Chung": "paid",
+          "Luka Khanna": "paid",
+          "Mylo Khanna": "paid",
+          "Elliot Lee": "paid"
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Evie French": "paid",
+          "Ada Edens": "paid",
+          "Edie Edens": "paid",
+          "Ellie Li": "",
+          "Niam Krishnaswamy": "paid",
+          "Arvin Krishnaswamy": "paid",
+          "Josiah Rogers": "",
+          "Melodi Oluwole": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Escher  Navarro": "paid",
+          "Shaw Navarro": "paid",
+          "Alden Amankwah": "paid",
+          "Elias Amankwah": "paid",
+          "Alexander Snyder": "paid",
+          "Isaac Snyder": "paid",
+          "Jadon Tyson": "paid",
+          "Luca Tyson": "paid",
+          "Abigail Mekdim": ""
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Taylor Settles": "",
+          "Ryan Choi": "paid",
+          "Claire Choi": "paid",
+          "Mariama  Fofana": "",
+          "Ruqayya  Fofana": "",
+          "Cam Freinberg": "paid",
+          "Demi Freinberg": "paid",
+          "Olivia Lee": ""
+        }
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Timi Idris": "",
+          "Ajooni Sidhu": "",
+          "Ajeet Sidhu": "",
+          "Hailey Eberhardt": "paid",
+          "Lukas Amlakie": "paid",
+          "Andrew Kennedy": "paid",
+          "Joshua Kennedy": "paid",
+          "Madeline Sacks": "",
+          "Johan Vazquez Harriott": "paid"
+        }
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Parker Connerley": "",
+          "Reilly Connerley": "",
+          "Tsemaye Omatsola": "",
+          "Daxton Zarr-Johnston": "",
+          "Robert Becton": "",
+          "Roman Becton": ""
+        }
+      }
+    }
+  },
+  "2025-09-28|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Kavir Sheth",
+          "Greyson Poertner",
+          "Anara Patel",
+          "Sahana Patel",
+          "Aliza Nizami",
+          "Idris Nizami",
+          "Rose Lee",
+          "Nora Edlow",
+          "Lily Fitzpatrick",
+          "Lennon Fitzpatrick"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Maeve Sem",
+          "Jacob Holbrook",
+          "Nicholas Mobley",
+          "Ellie Massey*",
+          "Henry Massey*",
+          "Boaz Nagy",
+          "Anik\u00f3 Nagy",
+          "Cameron  Zhu",
+          "Jai Knight",
+          "Liam Dickerson",
+          "Enzo Chen"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Madison Fried",
+          "Poppy Jenkins",
+          "Elliott Reed",
+          "Jordyn Hirschheimer",
+          "Reid Hirschjeimer",
+          "Ollie Geltman",
+          "Tess Geltman",
+          "Kiss Bailey",
+          "Hamburg",
+          "Jace Hamburg",
+          "Riley Edlow"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Lily Allen",
+          "Liam Janloo",
+          "Matthew Xu",
+          "Zachary Beckman",
+          "Eva  Seye",
+          "Avrum KAysin",
+          "Maya Kaysin",
+          "Hana Shanefelter",
+          "Adam Shanefelter",
+          "Bennett Lipin",
+          "Nia Eerete"
+        ]
+      },
+      "11:00 AM": {
+        "Michael": [
+          "Rez Brooks",
+          "Jaxson Brooks",
+          "Sherry George",
+          "Luke George",
+          "Briana Yarber",
+          "Kilian Scrivener",
+          "Joseph Englander",
+          "Rowan Kambhampati"
+        ]
+      },
+      "11:30 AM": {
+        "Michael": [
+          "Windell Wedderburn",
+          "Luke Williams",
+          "Henry Williams",
+          "Jayna Singh",
+          "Kavith Wanigasundara",
+          "Senuli Wanigasundara",
+          "Keelan Vaughn"
+        ]
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Kavir Sheth": "paid",
+          "Greyson Poertner": "paid",
+          "Anara Patel": "paid",
+          "Sahana Patel": "paid",
+          "Aliza Nizami": "",
+          "Idris Nizami": "",
+          "Rose Lee": "paid",
+          "Nora Edlow": "",
+          "Lily Fitzpatrick": "paid",
+          "Lennon Fitzpatrick": "paid"
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Maeve Sem": "paid",
+          "Jacob Holbrook": "",
+          "Nicholas Mobley": "",
+          "Ellie Massey*": "",
+          "Henry Massey*": "",
+          "Boaz Nagy": "paid",
+          "Anik\u00f3 Nagy": "paid",
+          "Cameron  Zhu": "paid",
+          "Jai Knight": "paid",
+          "Liam Dickerson": "",
+          "Enzo Chen": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Madison Fried": "paid",
+          "Poppy Jenkins": "",
+          "Elliott Reed": "paid",
+          "Jordyn Hirschheimer": "paid",
+          "Reid Hirschjeimer": "paid",
+          "Ollie Geltman": "paid",
+          "Tess Geltman": "",
+          "Kiss Bailey": "paid",
+          "Hamburg": "paid",
+          "Jace Hamburg": "paid",
+          "Riley Edlow": ""
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Lily Allen": "paid",
+          "Liam Janloo": "paid",
+          "Matthew Xu": "paid",
+          "Zachary Beckman": "paid",
+          "Eva  Seye": "",
+          "Avrum KAysin": "paid",
+          "Maya Kaysin": "",
+          "Hana Shanefelter": "",
+          "Adam Shanefelter": "",
+          "Bennett Lipin": "paid",
+          "Nia Eerete": ""
+        }
+      },
+      "11:00 AM": {
+        "Michael": {
+          "Rez Brooks": "paid",
+          "Jaxson Brooks": "paid",
+          "Sherry George": "paid",
+          "Luke George": "paid",
+          "Briana Yarber": "paid",
+          "Kilian Scrivener": "",
+          "Joseph Englander": "paid",
+          "Rowan Kambhampati": ""
+        }
+      },
+      "11:30 AM": {
+        "Michael": {
+          "Windell Wedderburn": "",
+          "Luke Williams": "",
+          "Henry Williams": "",
+          "Jayna Singh": "",
+          "Kavith Wanigasundara": "",
+          "Senuli Wanigasundara": "",
+          "Keelan Vaughn": ""
+        }
+      }
+    }
+  },
+  "2025-09-12|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": []
+      },
+      "9:30 AM": {
+        "Michael": []
+      },
+      "10:00 AM": {
+        "Michael": []
+      },
+      "10:30 AM": {
+        "Michael": []
+      },
+      "11:00 AM": {
+        "Michael": []
+      },
+      "11:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-05|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": []
+      },
+      "9:30 AM": {
+        "Michael": []
+      },
+      "10:00 AM": {
+        "Michael": []
+      },
+      "10:30 AM": {
+        "Michael": []
+      },
+      "11:00 AM": {
+        "Michael": []
+      },
+      "11:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-05|Bowie": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {
+        "Michael": []
+      },
+      "3:30 PM": {
+        "Michael": [
+          "Harper Bates"
+        ]
+      },
+      "4:00 PM": {
+        "Michael": [
+          "Everly  Vagts",
+          "Griffin  Vagts",
+          "Cooper Matson"
+        ]
+      },
+      "4:30 PM": {
+        "Michael": [
+          "Lucas Ngaleu",
+          "Lemuel Ngaleu",
+          "Lael Ngaleu",
+          "David Lowder *",
+          "Grayson Black"
+        ]
+      },
+      "5:00 PM": {
+        "Michael": [
+          "Roman Adu-Darko",
+          "Kaz Brown",
+          "Jace Brown"
+        ]
+      },
+      "5:30 PM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "3:00 PM": {
+        "Michael": {}
+      },
+      "3:30 PM": {
+        "Michael": {
+          "Harper Bates": "paid"
+        }
+      },
+      "4:00 PM": {
+        "Michael": {
+          "Everly  Vagts": "paid_manual",
+          "Griffin  Vagts": "paid_manual",
+          "Cooper Matson": "paid_manual"
+        }
+      },
+      "4:30 PM": {
+        "Michael": {
+          "Lucas Ngaleu": "paid",
+          "Lemuel Ngaleu": "paid",
+          "Lael Ngaleu": "paid",
+          "David Lowder *": "",
+          "Grayson Black": ""
+        }
+      },
+      "5:00 PM": {
+        "Michael": {
+          "Roman Adu-Darko": "paid",
+          "Kaz Brown": "paid",
+          "Jace Brown": "paid"
+        }
+      },
+      "5:30 PM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-09-11|Bowie": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "10:00 AM",
+      "10:30 AM",
+      "1:00 PM"
+    ],
+    "schedule": {
+      "10:00 AM": {
+        "Michael": [
+          "Cole Clayton"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": [
+          "Callie Mickey ",
+          "Elsie  Mickey "
+        ]
+      },
+      "1:00 PM": {
+        "Michael": [
+          "Lenora Anewalt-Newberry"
+        ]
+      }
+    },
+    "statuses": {
+      "10:00 AM": {
+        "Michael": {
+          "Cole Clayton": "paid"
+        }
+      },
+      "10:30 AM": {
+        "Michael": {
+          "Callie Mickey ": "paid",
+          "Elsie  Mickey ": "paid"
+        }
+      },
+      "1:00 PM": {
+        "Michael": {
+          "Lenora Anewalt-Newberry": ""
+        }
+      }
+    }
+  },
+  "2025-09-12|Bowie": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {
+        "Michael": [
+          "Lukas Amlakie"
+        ]
+      },
+      "3:30 PM": {
+        "Michael": [
+          "Andrew Rosenzweig",
+          "Anderson Dozier"
+        ]
+      },
+      "4:00 PM": {
+        "Michael": [
+          "Aariv Patel",
+          "Neeva  Patel",
+          "Roman Adu-Darko",
+          "David Lowder",
+          "Presley Taylor"
+        ]
+      },
+      "4:30 PM": {
+        "Michael": [
+          "Harper Bates",
+          "Kingston Tam",
+          "Brian McCullers",
+          "Sebastian (Bash) Johnson *",
+          "Christian McCullers",
+          "Isaiah Carter",
+          "Isaac  Carter"
+        ]
+      },
+      "5:00 PM": {
+        "Michael": [
+          "Savannah Freeland",
+          "Kayleb Farmer",
+          "Rylan Scott",
+          "Kaz Brown",
+          "Jace Brown",
+          "Cairo Nwagbo",
+          "Lincoln Thompson",
+          "Jameson Thompson",
+          "Keelan Vaughn"
+        ]
+      },
+      "5:30 PM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "3:00 PM": {
+        "Michael": {
+          "Lukas Amlakie": "paid"
+        }
+      },
+      "3:30 PM": {
+        "Michael": {
+          "Andrew Rosenzweig": "paid",
+          "Anderson Dozier": "paid"
+        }
+      },
+      "4:00 PM": {
+        "Michael": {
+          "Aariv Patel": "paid",
+          "Neeva  Patel": "paid",
+          "Roman Adu-Darko": "paid_manual",
+          "David Lowder": "",
+          "Presley Taylor": "paid"
+        }
+      },
+      "4:30 PM": {
+        "Michael": {
+          "Harper Bates": "paid",
+          "Kingston Tam": "paid",
+          "Brian McCullers": "paid",
+          "Sebastian (Bash) Johnson *": "paid_manual",
+          "Christian McCullers": "paid",
+          "Isaiah Carter": "paid",
+          "Isaac  Carter": "paid"
+        }
+      },
+      "5:00 PM": {
+        "Michael": {
+          "Savannah Freeland": "paid",
+          "Kayleb Farmer": "paid_manual",
+          "Rylan Scott": "paid",
+          "Kaz Brown": "paid",
+          "Jace Brown": "paid",
+          "Cairo Nwagbo": "paid",
+          "Lincoln Thompson": "paid",
+          "Jameson Thompson": "paid",
+          "Keelan Vaughn": "reached"
+        }
+      },
+      "5:30 PM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-09-19|Bowie": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {
+        "Michael": [
+          "Anderson Dozier"
+        ]
+      },
+      "3:30 PM": {
+        "Michael": [
+          "Andrew Rosenzweig",
+          "Janine Roasa",
+          "John Patrick Glister",
+          "Everly  Vagts ",
+          "Griffin  Vagts "
+        ]
+      },
+      "4:00 PM": {
+        "Michael": [
+          "Neeva  Patel",
+          "Aariv Patel",
+          "Roman Adu-Darko",
+          "Raelyn Dixon"
+        ]
+      },
+      "4:30 PM": {
+        "Michael": [
+          "Kingston Tam",
+          "Tarik Skodacek",
+          "Isaiah Carter",
+          "Isaac  Carter"
+        ]
+      },
+      "5:00 PM": {
+        "Michael": [
+          "Jamison Jones",
+          "Jordyn  Jones",
+          "Sebastian (Bash) Johnson",
+          "Rylan Scott",
+          "Amalia Oyenusi",
+          "Abi Akinbode",
+          "Skylar Lee",
+          "Sophia Lee"
+        ]
+      },
+      "5:30 PM": {
+        "Michael": [
+          "Aiden Ford",
+          "Jameson Thompson",
+          "Lincoln Thompson",
+          "Savannah Freeland"
+        ]
+      }
+    },
+    "statuses": {
+      "3:00 PM": {
+        "Michael": {
+          "Anderson Dozier": "paid"
+        }
+      },
+      "3:30 PM": {
+        "Michael": {
+          "Andrew Rosenzweig": "paid",
+          "Janine Roasa": "paid",
+          "John Patrick Glister": "paid",
+          "Everly  Vagts ": "paid",
+          "Griffin  Vagts ": "paid"
+        }
+      },
+      "4:00 PM": {
+        "Michael": {
+          "Neeva  Patel": "paid",
+          "Aariv Patel": "paid",
+          "Roman Adu-Darko": "paid",
+          "Raelyn Dixon": "reached"
+        }
+      },
+      "4:30 PM": {
+        "Michael": {
+          "Kingston Tam": "paid",
+          "Tarik Skodacek": "paid",
+          "Isaiah Carter": "paid_manual",
+          "Isaac  Carter": "paid_manual"
+        }
+      },
+      "5:00 PM": {
+        "Michael": {
+          "Jamison Jones": "",
+          "Jordyn  Jones": "",
+          "Sebastian (Bash) Johnson": "paid_manual",
+          "Rylan Scott": "paid_manual",
+          "Amalia Oyenusi": "",
+          "Abi Akinbode": "paid",
+          "Skylar Lee": "paid",
+          "Sophia Lee": "paid"
+        }
+      },
+      "5:30 PM": {
+        "Michael": {
+          "Aiden Ford": "reached",
+          "Jameson Thompson": "paid",
+          "Lincoln Thompson": "paid",
+          "Savannah Freeland": "paid"
+        }
+      }
+    }
+  },
+  "2025-09-25|Bowie": {
+    "instructors": [
+      "Micahael"
+    ],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {
+        "Micahael": [
+          "Kye Cort"
+        ]
+      },
+      "3:30 PM": {
+        "Micahael": [
+          "David Lowder *",
+          "Lucas Aran *"
+        ]
+      },
+      "4:00 PM": {
+        "Micahael": [
+          "ETHAN HOLLOWAY",
+          "Hamdaa Ababiya *"
+        ]
+      },
+      "4:30 PM": {
+        "Micahael": []
+      },
+      "5:00 PM": {
+        "Micahael": []
+      },
+      "5:30 PM": {
+        "Micahael": []
+      }
+    },
+    "statuses": {
+      "3:00 PM": {
+        "Micahael": {
+          "Kye Cort": "paid"
+        }
+      },
+      "3:30 PM": {
+        "Micahael": {
+          "David Lowder *": "",
+          "Lucas Aran *": "reached"
+        }
+      },
+      "4:00 PM": {
+        "Micahael": {
+          "ETHAN HOLLOWAY": "paid",
+          "Hamdaa Ababiya *": ""
+        }
+      },
+      "4:30 PM": {
+        "Micahael": {}
+      },
+      "5:00 PM": {
+        "Micahael": {}
+      },
+      "5:30 PM": {
+        "Micahael": {}
+      }
+    }
+  },
+  "2025-09-19|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {}
+    }
+  },
+  "2025-09-18|Bowie": {
+    "instructors": [
+      "Jed"
+    ],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {
+        "Jed": [
+          "Kye Cort"
+        ]
+      },
+      "3:30 PM": {
+        "Jed": [
+          "David Lowder *",
+          "Lucas Aran *"
+        ]
+      },
+      "4:00 PM": {
+        "Jed": [
+          "ETHAN HOLLOWAY",
+          "SOPHIA HOLLOWAY"
+        ]
+      },
+      "4:30 PM": {
+        "Jed": [
+          "Hamdaa Ababiya *",
+          "Hendrix Shorter"
+        ]
+      },
+      "5:00 PM": {
+        "Jed": []
+      },
+      "5:30 PM": {
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "3:00 PM": {
+        "Jed": {
+          "Kye Cort": "paid"
+        }
+      },
+      "3:30 PM": {
+        "Jed": {
+          "David Lowder *": "",
+          "Lucas Aran *": ""
+        }
+      },
+      "4:00 PM": {
+        "Jed": {
+          "ETHAN HOLLOWAY": "reached",
+          "SOPHIA HOLLOWAY": "reached"
+        }
+      },
+      "4:30 PM": {
+        "Jed": {
+          "Hamdaa Ababiya *": "",
+          "Hendrix Shorter": "reached"
+        }
+      },
+      "5:00 PM": {
+        "Jed": {}
+      },
+      "5:30 PM": {
+        "Jed": {}
+      }
+    }
+  },
+  "2025-09-26|Bowie": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {
+        "Michael": [
+          "Aariv Patel",
+          "Neeva  Patel",
+          "Brian McCullers",
+          "Christian McCullers",
+          "Roman Adu-Darko"
+        ]
+      },
+      "3:30 PM": {
+        "Michael": [
+          "Isaiah Carter",
+          "Isaac  Carter",
+          "Jamison Jones",
+          "Jordyn  Jones"
+        ]
+      },
+      "4:00 PM": {
+        "Michael": [
+          "Kingston Tam",
+          "Cairo Nwagbo",
+          "Abi Akinbode"
+        ]
+      },
+      "4:30 PM": {
+        "Michael": [
+          "Finnegan Bruce *",
+          "Anderson Dozier",
+          "Joel Davis",
+          "Lincoln Thompson",
+          "Jameson Thompson",
+          "Kahleel Gumbs"
+        ]
+      },
+      "5:00 PM": {
+        "Michael": [
+          "Amalia Oyenusi",
+          "Jet Telle",
+          "Evangeline Telle",
+          "Kahlei Gumbs",
+          "Kahlani Gumbs",
+          "Martin  Sedegah Jr."
+        ]
+      },
+      "5:30 PM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "3:00 PM": {
+        "Michael": {
+          "Aariv Patel": "paid",
+          "Neeva  Patel": "paid",
+          "Brian McCullers": "paid",
+          "Christian McCullers": "paid",
+          "Roman Adu-Darko": "paid_manual"
+        }
+      },
+      "3:30 PM": {
+        "Michael": {
+          "Isaiah Carter": "paid",
+          "Isaac  Carter": "paid",
+          "Jamison Jones": "paid_manual",
+          "Jordyn  Jones": "paid_manual"
+        }
+      },
+      "4:00 PM": {
+        "Michael": {
+          "Kingston Tam": "reached",
+          "Cairo Nwagbo": "paid",
+          "Abi Akinbode": "paid"
+        }
+      },
+      "4:30 PM": {
+        "Michael": {
+          "Finnegan Bruce *": "reached",
+          "Anderson Dozier": "paid",
+          "Joel Davis": "",
+          "Lincoln Thompson": "paid",
+          "Jameson Thompson": "paid",
+          "Kahleel Gumbs": "paid"
+        }
+      },
+      "5:00 PM": {
+        "Michael": {
+          "Amalia Oyenusi": "paid",
+          "Jet Telle": "paid",
+          "Evangeline Telle": "paid",
+          "Kahlei Gumbs": "paid",
+          "Kahlani Gumbs": "paid",
+          "Martin  Sedegah Jr.": "paid"
+        }
+      },
+      "5:30 PM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-09-15|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-16|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-17|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-09-25|SPRFC": {
+    "instructors": [],
+    "times": [
+      "1:00 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {}
+    }
+  },
+  "2025-10-03|Bowie": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-09-06|Bowie": {
+    "instructors": [],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {},
+      "5:00 PM": {},
+      "5:30 PM": {}
+    },
+    "statuses": {
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {},
+      "5:00 PM": {},
+      "5:30 PM": {}
+    }
+  },
+  "2025-09-04|Bowie": {
+    "instructors": [],
+    "times": [
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM",
+      "5:00 PM",
+      "5:30 PM"
+    ],
+    "schedule": {
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {},
+      "5:00 PM": {},
+      "5:30 PM": {}
+    },
+    "statuses": {
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {},
+      "5:00 PM": {},
+      "5:30 PM": {}
+    }
+  },
+  "2025-10-21|SPRFC": {
+    "instructors": [
+      "Michael",
+      "Jed"
+    ],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "1:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "2:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "3:30 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:00 PM": {
+        "Michael": [],
+        "Jed": []
+      },
+      "4:30 PM": {
+        "Michael": [],
+        "Jed": []
+      }
+    },
+    "statuses": {
+      "1:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "1:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "2:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "3:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:00 PM": {
+        "Michael": {},
+        "Jed": {}
+      },
+      "4:30 PM": {
+        "Michael": {},
+        "Jed": {}
+      }
+    }
+  },
+  "2025-10-19|SPRFC": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": []
+      },
+      "9:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {}
+      },
+      "9:30 AM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-10-21|Laurel": {
+    "instructors": [],
+    "times": [
+      "1:00 PM",
+      "1:30 PM",
+      "2:00 PM",
+      "2:30 PM",
+      "3:00 PM",
+      "3:30 PM",
+      "4:00 PM",
+      "4:30 PM"
+    ],
+    "schedule": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    },
+    "statuses": {
+      "1:00 PM": {},
+      "1:30 PM": {},
+      "2:00 PM": {},
+      "2:30 PM": {},
+      "3:00 PM": {},
+      "3:30 PM": {},
+      "4:00 PM": {},
+      "4:30 PM": {}
+    }
+  },
+  "2025-10-19|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": [
+          "Eden War",
+          "Manessah Hamilton *",
+          "Riley Edlow",
+          "Nora Edlow",
+          "Elysa Tchakoudie",
+          "Eden Tchakoudie",
+          "Conor Corso",
+          "James Corso"
+        ]
+      },
+      "9:30 AM": {
+        "Michael": [
+          "Enzo Chen",
+          "Cameron Zhu",
+          "Maeve Sem",
+          "Haana Rahman",
+          "Kinza Rahman",
+          "Kavir Sheth",
+          "Alice Yan"
+        ]
+      },
+      "10:00 AM": {
+        "Michael": [
+          "Madison Fried",
+          "Mia Fried",
+          "Ollie Geltman",
+          "Tess Geltman",
+          "Jordyn Hirschheimer",
+          "Reid Hirschjeimer",
+          "Evie French",
+          "Zander Sim"
+        ]
+      },
+      "10:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {
+          "Eden War": "paid",
+          "Manessah Hamilton *": "",
+          "Riley Edlow": "",
+          "Nora Edlow": "",
+          "Elysa Tchakoudie": "paid",
+          "Eden Tchakoudie": "paid",
+          "Conor Corso": "",
+          "James Corso": ""
+        }
+      },
+      "9:30 AM": {
+        "Michael": {
+          "Enzo Chen": "paid",
+          "Cameron Zhu": "",
+          "Maeve Sem": "paid",
+          "Haana Rahman": "",
+          "Kinza Rahman": "",
+          "Kavir Sheth": "paid",
+          "Alice Yan": "paid"
+        }
+      },
+      "10:00 AM": {
+        "Michael": {
+          "Madison Fried": "paid",
+          "Mia Fried": "paid",
+          "Ollie Geltman": "paid",
+          "Tess Geltman": "",
+          "Jordyn Hirschheimer": "paid",
+          "Reid Hirschjeimer": "paid",
+          "Evie French": "paid",
+          "Zander Sim": "paid"
+        }
+      },
+      "10:30 AM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-10-18|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": []
+      },
+      "9:30 AM": {
+        "Michael": []
+      },
+      "10:00 AM": {
+        "Michael": []
+      },
+      "10:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {}
+      },
+      "9:30 AM": {
+        "Michael": {}
+      },
+      "10:00 AM": {
+        "Michael": {}
+      },
+      "10:30 AM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-10-17|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": []
+      },
+      "9:30 AM": {
+        "Michael": []
+      },
+      "10:00 AM": {
+        "Michael": []
+      },
+      "10:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {}
+      },
+      "9:30 AM": {
+        "Michael": {}
+      },
+      "10:00 AM": {
+        "Michael": {}
+      },
+      "10:30 AM": {
+        "Michael": {}
+      }
+    }
+  },
+  "2025-10-17|SPRFC": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {}
+    }
+  },
+  "2025-10-16|Laurel": {
+    "instructors": [],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM",
+      "11:00 AM",
+      "11:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    },
+    "statuses": {
+      "9:00 AM": {},
+      "9:30 AM": {},
+      "10:00 AM": {},
+      "10:30 AM": {},
+      "11:00 AM": {},
+      "11:30 AM": {}
+    }
+  },
+  "2025-10-20|Laurel": {
+    "instructors": [
+      "Michael"
+    ],
+    "times": [
+      "9:00 AM",
+      "9:30 AM",
+      "10:00 AM",
+      "10:30 AM"
+    ],
+    "schedule": {
+      "9:00 AM": {
+        "Michael": []
+      },
+      "9:30 AM": {
+        "Michael": []
+      },
+      "10:00 AM": {
+        "Michael": []
+      },
+      "10:30 AM": {
+        "Michael": []
+      }
+    },
+    "statuses": {
+      "9:00 AM": {
+        "Michael": {}
+      },
+      "9:30 AM": {
+        "Michael": {}
+      },
+      "10:00 AM": {
+        "Michael": {}
+      },
+      "10:30 AM": {
+        "Michael": {}
+      }
+    }
+  }
+}
